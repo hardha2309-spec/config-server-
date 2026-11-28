@@ -1,2 +1,2 @@
-spring.application.name=config-server
-server.port=8888
+company.name=MyCompany
+company.verion=1.0
